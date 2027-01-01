@@ -1,3 +1,5 @@
+> **Legacy.** This is the old XDroid360, a fork of Xenia Edge. It gets no more updates. Its successor is [ARMX360](https://github.com/TheCafeGuy/ARMX360), with a new core written in Rust. Versions v0.1.0 to v0.3.0 stay here.
+
 <h1 align="center">XDroid360</h1>
 
 <p align="center">An unofficial, experimental Xbox 360 emulator for Android, built on Xenia.</p>
